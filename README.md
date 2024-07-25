@@ -1,4 +1,4 @@
-- 👀 Skills: NodeJS, JavaScript, Redis, Redisgraph, ReactJS, PostgreSQL, Bootstrap, Python, Apache Kafka, Knime, RPA
+- 👀 Skills: NodeJS, Redis, Redisgraph, ReactJS, PostgreSQL, Bootstrap, Python, Apache Kafka, Knime, RPA
 - 🌱 Currently Learning: CyberSecurity, Computer Forensics
 
 
