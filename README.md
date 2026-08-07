@@ -15,6 +15,3 @@ Node.js · TypeScript · NestJS · PostgreSQL · Redis · Apache Kafka · BullMQ
 
 **Currently going deeper on**
 Distributed systems and system design, moving toward Kubernetes and AWS.
-
-**Elsewhere**
-[Website](backz.dev)
